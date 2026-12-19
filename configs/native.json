@@ -1,0 +1,34 @@
+{
+  "experiment": {
+    "name": "trial",
+    "run_id": "run",
+    "model_id": "uninavid-7b-full-224-video-fps-1-grid-2",
+    "output_dir": "private",
+    "seed": 42,
+    "episode_manifest": "private/episodes.json",
+    "checkpoint_path": null
+  },
+  "randomness": {
+    "python": 42,
+    "numpy": 42,
+    "torch_cpu": 42,
+    "torch_cuda": 42,
+    "habitat": 42,
+    "iterator": 42
+  },
+  "backend": {
+    "deterministic_algorithms": false,
+    "policy": "error",
+    "cudnn_deterministic": false,
+    "cudnn_benchmark": false,
+    "cublas_workspace_config": null,
+    "allow_tf32": null
+  },
+  "inference": {
+    "mode": "native"
+  },
+  "habitat_overrides": [],
+  "assets": [],
+  "hash_assets": false,
+  "observation_checksums": true
+}
