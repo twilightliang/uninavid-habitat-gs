@@ -1,4 +1,4 @@
-# Failure Analysis and Training-Free Route Progress Guidance for Vision-Language Navigation
+# Training-Free Route Progress Guidance for Vision-Language Navigation with Uni-NaVid
 
 This project investigates navigation failures of pretrained Uni-NaVid in Habitat-GS, focusing on the discrepancy between goal proximity and successful task completion. It evaluates training-free interventions through action execution horizon adjustment, route progress guidance, and transition-aware prompting. No upstream affiliation or endorsement is implied.
 
